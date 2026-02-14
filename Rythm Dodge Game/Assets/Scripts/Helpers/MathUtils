@@ -1,0 +1,9 @@
+using UnityEngine;
+
+public static class MathUtils
+{
+    public static Vector3 Clamp(this Vector3 v, Vector3 vMin, Vector3 vMax)
+    {
+        return v;
+    }
+}
